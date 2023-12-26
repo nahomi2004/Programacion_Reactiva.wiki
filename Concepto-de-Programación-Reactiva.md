@@ -38,19 +38,19 @@ Ahora sí, sabiendo los anteriores conceptos, podemos definir a la programación
 
 ## Principios
 
-### Responsivos: 
+### Responsivos:
 Garantiza que las aplicaciones respondan rápidamente a las acciones del usuario.
 Ejemplo: Imagina un videojuego en el que tu personaje responde instantáneamente a tus órdenes de moverse o saltar.
 
-### Resilientes: 
+### Resilientes:
 Permite que las aplicaciones sigan funcionando incluso si algo sale mal.
 Ejemplo: Si estás viendo un video en línea y hay un problema momentáneo con la conexión, la aplicación podría continuar reproduciendo el video cuando la conexión se restablezca.
 
-### Elásticos: 
+### Elásticos:
 Permite que las aplicaciones manejen más trabajo sin volverse lentas.
 Ejemplo: Si una aplicación de chat se vuelve más popular y hay más usuarios, la programación reactiva permite que la aplicación maneje todas las nuevas conversaciones sin volverse más lenta.
 
-### Orientados a mensajes: 
+### Orientados a mensajes:
 Los componentes se comunican enviándose mensajes, como notas, de manera eficiente y sin depender directamente unos de otros.
 Ejemplo: Imagina un equipo de trabajo donde todos se comunican a través de notas adhesivas. Cada miembro del equipo puede leer y responder a las notas en su propio tiempo, sin interrupciones directas.
 
