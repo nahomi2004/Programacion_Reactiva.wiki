@@ -63,4 +63,5 @@ La programación reactiva surge como respuesta a la necesidad de construir siste
 ![image](https://github.com/nahomi2004/Programacion_Reactiva/assets/130590557/0f2f7bf2-7f2f-4d2c-987c-c095fb59bf0e)
 
 # Referencias:
-Íñigo, A. (2017). _¿Qué es la Programación Reactiva? Una introducción_. Profile. Recuperado el 25 de diciembre de 2023 de https://profile.es/blog/que-es-> la-programacion-reactiva-una-introduccion/
+
+Íñigo, A. (2017). _¿Qué es la Programación Reactiva? Una introducción_. Profile. Recuperado el 25 de diciembre de 2023 de https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
